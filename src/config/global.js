@@ -336,12 +336,12 @@ export default {
     },
     {
       referencia:
-        'Canva. (2024). Canva Create 2024: Presentamos un Canva completamente nuevo.',
+        'Canva. (2024). <em>Canva Create</em> 2024: Presentamos un Canva completamente nuevo.',
       link: 'https://www.canva.com/es_es/medios/noticias/canva-for-work/',
     },
     {
       referencia:
-        'Certiport. (2025). Adobe Certified Professional in Digital Video Using Adobe Premiere Pro [Objetivos del examen, versión en español].',
+        'Certiport. (2025). <em>Adobe Certified Professional in Digital Video Using Adobe Premiere Pro</em> [Objetivos del examen, versión en español].',
       link: 'https://www.pue.es/pue-academy/certiport/examenes/objetivos/adobe-premiere-pro-2025/es',
     },
     {
@@ -376,7 +376,7 @@ export default {
     },
     {
       referencia:
-        'RTVE. (2025, 22 de marzo). 130 años de cine [Video]. RTVE Play.',
+        'RTVE. (2025, 22 de marzo). 130 años de cine [Video]. RTVE <em>Play</em>.',
       link: 'https://www.rtve.es/play/videos/telediario-fin-de-semana/130-anos-cine/16503013/',
     },
     {
@@ -442,7 +442,7 @@ export default {
         {
           nombre: 'Andrés Felipe Velandia Espitia',
           cargo: 'Revisor metodológico y pedagógico',
-          centro: 'Regional Distrito Capital - Centro de Diseño y Metrología',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
         },
         {
           nombre: 'María Fernanda Morales Angulo',

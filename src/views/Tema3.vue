@@ -325,7 +325,7 @@
         .container.h-100
           .row.align-content-center.bg-color-09.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-0 Para complementar los conocimientos sobre fotografía de moda, se invita a consultar el pódcast Fotografías que informan: del producto a la imagen, que aborda la selección de vistas, la iluminación y la composición para mostrar características del producto y ofrecer información útil al consumidor.
+              p.mb-0 Para complementar los conocimientos sobre fotografía de moda, se invita a consultar el pódcast “Fotografías que informan: del producto a la imagen”, que aborda la selección de vistas, la iluminación y la composición para mostrar características del producto y ofrecer información útil al consumidor.
 
 
     .bloque-texto-g.bg-color-02.p-3.p-sm-4.p-md-5.mb-4

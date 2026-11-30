@@ -195,7 +195,7 @@
         .container.h-100
           .row.align-content-center.bg-color-09.mb-0.p-3.br-15.h-100
             .col-lg-12
-              p.mb-0 Para complementar los conocimientos sobre fundamentos de marca, se invita a consultar el pódcast La identidad de marca en cada pieza, que explica cómo relacionar propósito, expresión visual y contenido comercial para mantener coherencia en fotografías, catálogos y videos de una empresa de moda.
+              p.mb-0 Para complementar los conocimientos sobre fundamentos de marca, se invita a consultar el pódcast “La identidad de marca en cada pieza”, que explica cómo relacionar propósito, expresión visual y contenido comercial para mantener coherencia en fotografías, catálogos y videos de una empresa de moda.
 
 
     .bloque-texto-g.bg-color-02.p-3.p-sm-4.p-md-5.mb-3
